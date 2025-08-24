@@ -1,0 +1,44 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free Life Insurance Estimator. Calculate the life insurance coverage your family needs based on income, debts, and expenses.">
+  <title>Life Insurance Needs Estimator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Life Insurance Estimator</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="car-insurance.html">Car Insurance</a>
+      <a href="travel-insurance.html">Travel Insurance</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Estimate Your Life Insurance Needs</h2>
+    <form id="lifeInsuranceForm">
+      <label>Annual Income ($):</label>
+      <input type="number" id="annualIncome" required><br>
+
+      <label>Outstanding Debts ($):</label>
+      <input type="number" id="debts" required><br>
+
+      <label>Number of Dependents:</label>
+      <input type="number" id="dependents" required><br>
+
+      <button type="button" onclick="calculateLifeInsurance()">Calculate</button>
+    </form>
+
+    <p id="lifeResult"></p>
+  </main>
+
+  <footer>
+    <p>© 2025 Insurance Tools Hub</p>
+  </footer>
+</body>
+</html>
